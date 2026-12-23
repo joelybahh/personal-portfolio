@@ -11,3 +11,13 @@ With a channel: before touching code, find the task this work belongs to (search
 
 Write ticket bodies, notes, run summaries and release notes plainly and specifically: what changed, what is left, what the person needs to decide. No slogans or three-beat fragments, no `not just X, but Y`, no mood or hype words (`calm`, `a little`, `seamless`, `powerful`, `robust`, `unlock`), no filler vocabulary (`delve`, `crucial`, `underscore`, `Additionally`, `serves as`). Headings name the thing; skip ALL-CAPS labels, bold on every line and em dashes for drama. Errors say what happened and what to try; results say what was validated and what was not.
 <!-- depot:end -->
+
+<!-- BEGIN:nextjs-agent-rules -->
+
+## This is NOT the Next.js you know
+
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+
+<!-- END:nextjs-agent-rules -->

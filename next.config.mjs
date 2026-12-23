@@ -19,7 +19,7 @@ const nextConfig = {
   // from a phone/other device on the LAN (otherwise Next flags them as
   // cross-origin and client JS may fail to wire up). Add your machine's LAN IP
   // here; it can change with DHCP. Dev-only — ignored in production builds.
-  allowedDevOrigins: ["10.157.16.130"],
+  allowedDevOrigins: ["10.157.16.130", "192.168.4.27"],
   images: {
     formats: ["image/avif", "image/webp"],
   },
